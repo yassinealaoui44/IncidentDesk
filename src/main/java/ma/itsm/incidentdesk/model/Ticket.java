@@ -23,8 +23,8 @@ public class Ticket {
        this.resolvedAt = resolvedAt;
        this.technician = technician;
     }
-    public Ticket(String title,String description,TicketKind kind,Instant deadline){
-        this(null,title,description,kind,TicketStatus.OUVERT,Instant.now(),deadline,null,null);
+    public Ticket(String title,String description,TicketKind kind,Instant createdAt,Instant deadline){
+        this(null,title,description,kind,TicketStatus.OUVERT,createdAt,deadline,null,null);
     }
 
     public Long getId() {
